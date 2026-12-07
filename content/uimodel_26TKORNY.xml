@@ -1,0 +1,1348 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel adoev="2026" csempeMod="MENU" id="26TKORNY" info="Bejelentő és változásbejelentő a 2026. évi környezetvédelmi termékdíj kötelezettségről" mainDocumentId="26TKORNY" major="1" minor="0" mukodesiMod="KIAJANLAS" name="26TKORNY" templateType="single" tipus="VALTOZAS_BEJELENTO" webDefaultLength="4" webInfo="Bejelentés és változásbejelentés a 2026. évi környezetvédelmi termékdíj kötelezettségről, átvállalásáról" webName="2026. évi termékdíj kötelezettsége, átvállalás bejelentése" webOnell="false">
+    <Form id="26TKORNY" name="26TKORNY" webDefaultLength="4" webInfo="Bejelentés és változásbejelentés a 2026. évi környezetvédelmi termékdíj kötelezettségről, átvállalásáról" webName="2026. évi termékdíj kötelezettsége, átvállalás bejelentése">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="40MB" sum_size="300MB" rsize="41943040" rsum_size="314572800"/>
+            <ATTACHEMENT id="1" description="Átvállalási szerződés" required="0" min_count="0" max_count="0" file_extensions="PDF;JPG;JPEG;TIF"/>
+            <ATTACHEMENT id="2" description="Egyéb dokumentum" required="0" min_count="0" max_count="0" file_extensions="PDF;JPG;JPEG;TIF"/>
+        </Attachements>
+        <DynGroup chainId="120055">
+            <SimpleView defaultView="LIST">
+                <SimpleViewItem grid="3" hdText="900000">
+                    <fid>0BXXXXC003A</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="3" hdText="900001">
+                    <fid>0BXXXXC002A</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="2" hdText="900002">
+                    <fid>0BXXXXE0001AA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="8" hdText="900003">
+                    <fid>0BXXXXE0001BA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="2" hdText="900004">
+                    <fid>0BXXXXE0001CA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="2" hdText="900005">
+                    <fid>0BXXXXE0002AA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="8" hdText="900006">
+                    <fid>0BXXXXE0002BA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="2" hdText="900007">
+                    <fid>0BXXXXE0002CA</fid>
+                </SimpleViewItem>
+            </SimpleView>
+        </DynGroup>
+        <DynamicStructure id="120056" maxCount="99">
+            <PartIndex fgId="120056" index="0"/>
+        </DynamicStructure>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120003" name="Adózóval kapcsolatos adatok" wId="FG1">
+            <FGFunction btnLabel="Adatbejelentés" name="fgNew"/>
+            <FGFunction btnLabel="Módosítás" name="fgModify"/>
+            <FGFunction btnLabel="Törlés" name="fgDelete"/>
+            <Fid>0A0001D001A</Fid>
+            <Fid>0A0001D002A</Fid>
+            <Fid>0A0001D003A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001D001A" label="Adózó/kötelezett adószáma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adószám" webLength="3" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001D002A" label="Adózó/kötelezett adóazonosító jele:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adóazonosító" webLength="3" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="10" type="INLINE_GROUP" wId="FG1_G1_I1_IG3">
+                        <Field id="0A0001D003A" label="Adózó/kötelezett neve:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adózóneve" webLength="10" wId="FG1_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="200" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120436.html" fgroupType="NORMAL" id="120436" name="Ügyintéző adatai" wId="FG2">
+            <Fid>0A0001D004A</Fid>
+            <Fid>0A0001D005A</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG2_G1_I1_IG1">
+                        <Field id="0A0001D004A" label="Ügyintéző neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ügyintéző_neve" webLength="8" wId="FG2_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001D005A" label="Telefonszáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ügyintéző_telefon" webLength="4" wId="FG2_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="G_120013.html" fgroupType="NORMAL" id="120013" name="Bejelentés típusa és hatálya" wId="FG3">
+            <FGFunction btnLabel="Új bejelentés" name="fgNew"/>
+            <FGFunction btnLabel="Korábbi bejelentés módosítása" name="fgModify"/>
+            <FGFunction btnLabel="Kijelentkezés státusz zárása" name="fgDelete"/>
+            <Fid>0A0001E001A</Fid>
+            <Fid>0A0001E002A</Fid>
+            <Fid>0A0001E003A</Fid>
+            <Fid>0A0001E004A</Fid>
+            <Fid>0A0001C001A</Fid>
+            <Layout label="Bejelentés típusa:" type="SUBTITLE" wId="FG3_ST1">
+                <Layout type="GROUP" wId="FG3_ST1_G1">
+                    <Layout type="INLINE" wId="FG3_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST1_G1_I1_IG1">
+                            <Field ariaText="Bejelentés típusa:" id="0A0001E001A" label="" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="Bejelentés_típusa" webLength="2" wId="FG3_ST1_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="10" type="INLINE_GROUP" wId="FG3_ST1_G1_I1_IG2">
+                            <Field ariaText="Bejelentés típusa:" id="0A0001E002A" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="Bejelentés_típusa_megnev" webLength="10" wId="FG3_ST1_G1_I1_IG2_F1" calculated="true" default="false" help="D_25431.html" irids="7" maxLength="100" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG3_G2">
+                <Layout type="INLINE" wId="FG3_G2_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_G2_I1_IG1">
+                        <Field id="0A0001E003A" label="Bejelentett adatok hatálya:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="Bejelentett_adatok_hatálya" webLength="3" wId="FG3_G2_I1_IG1_F1" calculated="false" default="false" help="D_24871.html" irids="3" mask="2026.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP">
+                        <Field id="120434" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G2_I1_IGH3">
+                        <Field id="0A0001E004A" label="A hatály dátuma kizárólag az átvállalási szerződés(ek) nyilvántartásba vételére vonatkozik (ASZ)" labelGrid="6" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="hatály_asz" webLength="1" wId="FG3_G2_I1_IGH3_F1" calculated="false" default="false" help="D_25433.html" irids="9" metaType="4"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout grid="2" longLabel="true" type="VERTICAL" wId="FG3_V3">
+                <Field id="0A0001C001A" label="A NAV értesítése alapján javítani kívánt adatlap iktatószáma:" labelGrid="6" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="nyilv_szám" webLength="2" wId="FG3_V3_F1" calculated="false" default="false" help="D_24657.html" irids="3" mask="##########" maxLength="10" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="3" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120014.html" fgroupType="NORMAL" id="120014" name="Termékdíj-átalányra vonatkozó adatok bejelentése" wId="FG4">
+            <FGFunction btnLabel="Bejelentkezés" name="fgNew"/>
+            <FGFunction btnLabel="Változásbejelentés" name="fgModify"/>
+            <FGFunction btnLabel="Kijelentkezés" name="fgDelete"/>
+            <Fid>0A0001F001A</Fid>
+            <Fid>0A0001F002A</Fid>
+            <Fid>0A0001F003A</Fid>
+            <Fid>0A0001F004A</Fid>
+            <Fid>0A0001F005A</Fid>
+            <Fid>0A0001F006A</Fid>
+            <Layout label="Termékdíj-átalányra való jogosultság bejelentése jogcím szerint" type="SUBTITLE" wId="FG4_ST1">
+                <Layout type="GROUP" wId="FG4_ST1_G1">
+                    <Layout type="INLINE" wId="FG4_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP_HORIZONTAL" wId="FG4_ST1_G1_I1_IGH1">
+                            <Field id="0A0001F001A" label="Ktdt. 2. § 6. pontja szerinti csekély mennyiségű kibocsátó:" labelGrid="7" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="csekély_menny_kibocs" webLength="1" wId="FG4_ST1_G1_I1_IGH1_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST1_G1_I1_IG2">
+                            <Field id="0A0001F002A" label="Kötelezettség keletkeztetése:" labelGrid="3" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="Köt_keletkeztetés_csekély" webLength="3" wId="FG4_ST1_G1_I1_IG2_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG4_G2">
+                <Layout type="INLINE" wId="FG4_G2_I1">
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP_HORIZONTAL" wId="FG4_G2_I1_IGH1">
+                        <Field id="0A0001F003A" label="Ktdt. 2. § 30. pont c) bekezdés szerinti gépjárműátalány fizető:" labelGrid="7" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="gépj_átalány" webLength="1" wId="FG4_G2_I1_IGH1_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_G2_I1_IG2">
+                        <Field id="0A0001F004A" label="Kötelezettség keletkeztetése:" labelGrid="3" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="Köt_keletkeztetés_gépj" webLength="3" wId="FG4_G2_I1_IG2_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Termékdíj-átalányra jogosító mennyiség túllépésének bejelentése" type="SUBTITLE" wId="FG4_ST3">
+                <Layout type="GROUP" wId="FG4_ST3_G1">
+                    <Layout type="INLINE" wId="FG4_ST3_G1_I1">
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP_HORIZONTAL" wId="FG4_ST3_G1_I1_IGH1">
+                            <Field id="0A0001F005A" label="Nyilatkozom, hogy a Ktdt  2. § 6. pontja szerinti mennyiséget túlléptem." labelGrid="7" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="túlléptem" webLength="1" wId="FG4_ST3_G1_I1_IGH1_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST3_G1_I1_IG2">
+                            <Field id="0A0001F006A" label="A túllépés időpontja:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="Túllépés_dátum" webLength="3" wId="FG4_ST3_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="2026.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="4" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120327.html" fgroupType="NORMAL" id="120327" name="Kötelezetti státuszok és termékkörök bejelentése" wId="FG5">
+            <FGFunction btnLabel="Bejelentkezés" name="fgNew"/>
+            <FGFunction btnLabel="Változásbejelentés" name="fgModify"/>
+            <FGFunction btnLabel="Kijelentkezés" name="fgDelete"/>
+            <Fid>120435</Fid>
+            <Fid>0A0001G0001AA</Fid>
+            <Fid>0A0001G0002AA</Fid>
+            <Fid>0A0001G0001BA</Fid>
+            <Fid>0A0001G0002BA</Fid>
+            <Fid>0A0001G0001CA</Fid>
+            <Fid>0A0001G0002CA</Fid>
+            <Fid>0A0001G0005BA</Fid>
+            <Layout type="GROUP" wId="FG5_G1">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG5_G1_V1">
+                    <Field id="120435" label="Általános díjtétellel teljesítés" mandatory="false" readonly="false" searcher="false" style="text--size-16 text--bold" type="LABEL" webLength="4" wId="FG5_G1_V1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                </Layout>
+            </Layout>
+            <Layout label="Egyéb kőolajtermék" type="TITLEGROUP" wId="FG5_TG2">
+                <Layout type="GROUP" wId="FG5_TG2_G1">
+                    <Layout type="INLINE" wId="FG5_TG2_G1_I1">
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP_HORIZONTAL" wId="FG5_TG2_G1_I1_IGH1">
+                            <Field id="0A0001G0001AA" label="Általános szabályok szerint kötelezett" labelGrid="6" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[Főlap]A1" webLength="6" wId="FG5_TG2_G1_I1_IGH1_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP_HORIZONTAL" wId="FG5_TG2_G1_I1_IGH2">
+                            <Field id="0A0001G0002AA" label="Készletre vételt választó" labelGrid="6" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[Főlap]A2" webLength="6" wId="FG5_TG2_G1_I1_IGH2_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Egyéb műanyagtermék" type="TITLEGROUP" wId="FG5_TG3">
+                <Layout type="GROUP" wId="FG5_TG3_G1">
+                    <Layout type="INLINE" wId="FG5_TG3_G1_I1">
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP_HORIZONTAL" wId="FG5_TG3_G1_I1_IGH1">
+                            <Field id="0A0001G0001BA" label="Általános szabályok szerint kötelezett" labelGrid="6" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[Főlap]B1" webLength="6" wId="FG5_TG3_G1_I1_IGH1_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP_HORIZONTAL" wId="FG5_TG3_G1_I1_IGH2">
+                            <Field id="0A0001G0002BA" label="Készletre vételt választó" labelGrid="6" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[Főlap]B2" webLength="6" wId="FG5_TG3_G1_I1_IGH2_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Egyéb vegyipari termék" type="TITLEGROUP" wId="FG5_TG4">
+                <Layout type="GROUP" wId="FG5_TG4_G1">
+                    <Layout type="INLINE" wId="FG5_TG4_G1_I1">
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP_HORIZONTAL" wId="FG5_TG4_G1_I1_IGH1">
+                            <Field id="0A0001G0001CA" label="Általános szabályok szerint kötelezett" labelGrid="6" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[Főlap]C1" webLength="6" wId="FG5_TG4_G1_I1_IGH1_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP_HORIZONTAL" wId="FG5_TG4_G1_I1_IGH2">
+                            <Field id="0A0001G0002CA" label="Készletre vételt választó" labelGrid="6" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[Főlap]C2" webLength="6" wId="FG5_TG4_G1_I1_IGH2_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                        </Layout>
+                        <Layout fixGrid="true" grid="12" type="INLINE_GROUP_HORIZONTAL">
+                            <Field id="120437" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="12" calculated="false" default="false" irids="0" metaType="0"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Visszaigénylői státusz bejelentése" type="TITLEGROUP" wId="FG5_TG5">
+                <Layout type="GROUP" wId="FG5_TG5_G1">
+                    <Layout type="INLINE" wId="FG5_TG5_G1_I1">
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP_HORIZONTAL" wId="FG5_TG5_G1_I1_IGH1">
+                            <Field id="0A0001G0005BA" label="Visszaigénylői státusz bejelentése" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[Főlap]B5" webLength="1" wId="FG5_TG5_G1_I1_IGH1_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120055" chainView="HORIZONTAL" defaultGroup="false" index="5" maxCount="99" nextId="120056" toggleSwitch="false" type="DYNAMIC" webHelp="G_120056.html" fgroupType="NORMAL" id="120056" name="Kérelem az átvállalási szerződés nyilvántartásba vételére" wId="FG6">
+            <FGFunction btnLabel="Bejelentkezés" name="fgNew"/>
+            <FGFunction btnLabel="Változásbejelentés" name="fgModify"/>
+            <FGFunction btnLabel="Kijelentkezés" name="fgDelete"/>
+            <Fid>0BXXXXC001A</Fid>
+            <Fid>0BXXXXC002A</Fid>
+            <Fid>0BXXXXC003A</Fid>
+            <Fid>0BXXXXD001A</Fid>
+            <Fid>0BXXXXD002A</Fid>
+            <Fid>0BXXXXD003A</Fid>
+            <Fid>0BXXXXD004A</Fid>
+            <Fid>0BXXXXD005A</Fid>
+            <Fid>0BXXXXD006A</Fid>
+            <Fid>0BXXXXD007A</Fid>
+            <Fid>0BXXXXD008A</Fid>
+            <Fid>0BXXXXD009A</Fid>
+            <Fid>0BXXXXD010A</Fid>
+            <Fid>0BXXXXE0001AA</Fid>
+            <Fid>0BXXXXE0001BA</Fid>
+            <Fid>0BXXXXE0001CA</Fid>
+            <Fid>0BXXXXE0002AA</Fid>
+            <Fid>0BXXXXE0002BA</Fid>
+            <Fid>0BXXXXE0002CA</Fid>
+            <Fid>0BXXXXE0003AA</Fid>
+            <Fid>0BXXXXE0003BA</Fid>
+            <Fid>0BXXXXE0003CA</Fid>
+            <Fid>0BXXXXE0004AA</Fid>
+            <Fid>0BXXXXE0004BA</Fid>
+            <Fid>0BXXXXE0004CA</Fid>
+            <Fid>0BXXXXE0005AA</Fid>
+            <Fid>0BXXXXE0005BA</Fid>
+            <Fid>0BXXXXE0005CA</Fid>
+            <Fid>0BXXXXE0006AA</Fid>
+            <Fid>0BXXXXE0006BA</Fid>
+            <Fid>0BXXXXE0006CA</Fid>
+            <Fid>0BXXXXE0007AA</Fid>
+            <Fid>0BXXXXE0007BA</Fid>
+            <Fid>0BXXXXE0007CA</Fid>
+            <Fid>0BXXXXE0008AA</Fid>
+            <Fid>0BXXXXE0008BA</Fid>
+            <Fid>0BXXXXE0008CA</Fid>
+            <Fid>0BXXXXE0009AA</Fid>
+            <Fid>0BXXXXE0009BA</Fid>
+            <Fid>0BXXXXE0009CA</Fid>
+            <Fid>0BXXXXE0010AA</Fid>
+            <Fid>0BXXXXE0010BA</Fid>
+            <Fid>0BXXXXE0010CA</Fid>
+            <Fid>0BXXXXE0011AA</Fid>
+            <Fid>0BXXXXE0011BA</Fid>
+            <Fid>0BXXXXE0011CA</Fid>
+            <Fid>0BXXXXE0012AA</Fid>
+            <Fid>0BXXXXE0012BA</Fid>
+            <Fid>0BXXXXE0012CA</Fid>
+            <Fid>0BXXXXE0013AA</Fid>
+            <Fid>0BXXXXE0013BA</Fid>
+            <Fid>0BXXXXE0013CA</Fid>
+            <Fid>0BXXXXE0014AA</Fid>
+            <Fid>0BXXXXE0014BA</Fid>
+            <Fid>0BXXXXE0014CA</Fid>
+            <Fid>0BXXXXE0015AA</Fid>
+            <Fid>0BXXXXE0015BA</Fid>
+            <Fid>0BXXXXE0015CA</Fid>
+            <Fid>0BXXXXE0016AA</Fid>
+            <Fid>0BXXXXE0016BA</Fid>
+            <Fid>0BXXXXE0016CA</Fid>
+            <Fid>0BXXXXE0017AA</Fid>
+            <Fid>0BXXXXE0017BA</Fid>
+            <Fid>0BXXXXE0017CA</Fid>
+            <Fid>0BXXXXE0018AA</Fid>
+            <Fid>0BXXXXE0018BA</Fid>
+            <Fid>0BXXXXE0018CA</Fid>
+            <Fid>0BXXXXE0019AA</Fid>
+            <Fid>0BXXXXE0019BA</Fid>
+            <Fid>0BXXXXE0019CA</Fid>
+            <Fid>0BXXXXE0020AA</Fid>
+            <Fid>0BXXXXE0020BA</Fid>
+            <Fid>0BXXXXE0020CA</Fid>
+            <Fid>0BXXXXE0021AA</Fid>
+            <Fid>0BXXXXE0021BA</Fid>
+            <Fid>0BXXXXE0021CA</Fid>
+            <Fid>0BXXXXE0022AA</Fid>
+            <Fid>0BXXXXE0022BA</Fid>
+            <Fid>0BXXXXE0022CA</Fid>
+            <Fid>0BXXXXE0023AA</Fid>
+            <Fid>0BXXXXE0023BA</Fid>
+            <Fid>0BXXXXE0023CA</Fid>
+            <Fid>0BXXXXE0024AA</Fid>
+            <Fid>0BXXXXE0024BA</Fid>
+            <Fid>0BXXXXE0024CA</Fid>
+            <Fid>0BXXXXE0025AA</Fid>
+            <Fid>0BXXXXE0025BA</Fid>
+            <Fid>0BXXXXE0025CA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout label="A szerződő partner adatai" type="SUBTITLE" wId="FG6_ST1">
+                <Layout type="GROUP" wId="FG6_ST1_G1">
+                    <Layout type="INLINE" wId="FG6_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG6_ST1_G1_I1_IG1">
+                            <Field id="0BXXXXC001A" label="Neve:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="szerz__Part_neve" webLength="12" wId="FG6_ST1_G1_I1_IG1_F1" calculated="false" default="false" help="D_24396.html" irids="8" maxLength="200" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG6_ST1_G1_I1_IG2">
+                            <Field id="0BXXXXC002A" label="Adóazonosító jele:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="Adóazonosító_jele_asz" webLength="3" wId="FG6_ST1_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG6_ST1_G1_I1_IG3">
+                            <Field id="0BXXXXC003A" label="Adószáma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="Adószáma_asz" webLength="3" wId="FG6_ST1_G1_I1_IG3_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Az átvállalás fő jellemzői" type="SUBTITLE" wId="FG6_ST2">
+                <Layout type="GROUP" wId="FG6_ST2_G1">
+                    <Layout type="INLINE" wId="FG6_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG6_ST2_G1_I1_IG1">
+                            <Field id="0BXXXXD001A" label="Kérelem típusa:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="ASZ_bejelentés_módja" webLength="3" wId="FG6_ST2_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="D_24405.html" irids="8" maxLength="35" metaType="1" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG6_ST2_G1_I1_IG2">
+                            <Field id="0BXXXXD002A" label="Javítandó nyomtatvány iktatószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="JavNyomtVonalkód" webLength="3" wId="FG6_ST2_G1_I1_IG2_F1" calculated="false" default="false" help="D_24907.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG6_ST2_G1_I1_IG3">
+                            <Field id="0BXXXXD003A" label="Szerződés száma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ASZ_átv_szerzszám" webLength="5" wId="FG6_ST2_G1_I1_IG3_F1" calculated="false" default="false" help="D_24406.html" irids="8" maxLength="34" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP_HORIZONTAL" wId="FG6_ST2_G1_I1_IGH4">
+                            <Field id="0BXXXXD004A" label="Az átvállalási szerződés nem jött létre, kérem annak nyilvántartásból való törlését." labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="Atvallalas_torles" webLength="9" wId="FG6_ST2_G1_I1_IGH4_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG6_G3">
+                <Layout type="INLINE" wId="FG6_G3_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG6_G3_I1_IG1">
+                        <Field id="0BXXXXD005A" label="Átvállalás kezdete:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="átvDátum_kezdete" webLength="3" wId="FG6_G3_I1_IG1_F1" calculated="false" default="false" help="D_24402.html" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG6_G3_I1_IG2">
+                        <Field id="0BXXXXD006A" label="Átvállalás vége:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="átvDátum_vége" webLength="3" wId="FG6_G3_I1_IG2_F1" calculated="false" default="false" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG6_G3_I1_IG3">
+                        <Field id="0BXXXXD007A" label="Átvállalás jogcíme:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="Átvállalás_jogcíme" webLength="3" wId="FG6_G3_I1_IG3_F1" calculated="false" default="false" dynList="false" help="D_24404.html" irids="8" maxLength="150" metaType="1" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP_HORIZONTAL" wId="FG6_G3_I1_IGH4">
+                        <Field id="0BXXXXD008A" label="Nyilatkozom, hogy a Ktdt.14.§ (5) bekezdése alapján megkötött átvállalási szerződésben és a benyújtott kérelmen megjelölt átvállalási jogcímnek megfelelek." labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="Nyilatkozat" webLength="11" wId="FG6_G3_I1_IGH4_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG6_G3_I1_IG5">
+                        <Field id="0BXXXXD009A" label="Átvállalás kezdő időpontja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="átv_kezdö_dátuma" webLength="3" wId="FG6_G3_I1_IG5_F1" calculated="false" default="false" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG6_G3_I1_IG6">
+                        <Field id="0BXXXXD010A" label="Nyilvántartási szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="Nyilvántartási_szám" webLength="3" wId="FG6_G3_I1_IG6_F1" calculated="false" default="false" irids="3" mask="##########/##-####" maxLength="18" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Átvállalás részletezése" type="TITLE" wId="FG6_T4">
+                <Layout type="GROUP" wId="FG6_T4_G1">
+                    <Layout type="INLINE" wId="FG6_T4_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G1_I1_IG1">
+                            <Field id="0BXXXXE0001AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A1" webLength="2" wId="FG6_T4_G1_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY1" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G1_I1_IG2">
+                            <Field id="0BXXXXE0001BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B1" webLength="8" wId="FG6_T4_G1_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY1" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G1_I1_IG3">
+                            <Field id="0BXXXXE0001CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C1" webLength="2" wId="FG6_T4_G1_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G2">
+                    <Layout type="INLINE" wId="FG6_T4_G2_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G2_I1_IG1">
+                            <Field id="0BXXXXE0002AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A2" webLength="2" wId="FG6_T4_G2_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY2" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G2_I1_IG2">
+                            <Field id="0BXXXXE0002BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B2" webLength="8" wId="FG6_T4_G2_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY2" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G2_I1_IG3">
+                            <Field id="0BXXXXE0002CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C2" webLength="2" wId="FG6_T4_G2_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G3">
+                    <Layout type="INLINE" wId="FG6_T4_G3_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G3_I1_IG1">
+                            <Field id="0BXXXXE0003AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A3" webLength="2" wId="FG6_T4_G3_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY3" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G3_I1_IG2">
+                            <Field id="0BXXXXE0003BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B3" webLength="8" wId="FG6_T4_G3_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY3" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G3_I1_IG3">
+                            <Field id="0BXXXXE0003CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C3" webLength="2" wId="FG6_T4_G3_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G4">
+                    <Layout type="INLINE" wId="FG6_T4_G4_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G4_I1_IG1">
+                            <Field id="0BXXXXE0004AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A4" webLength="2" wId="FG6_T4_G4_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY4" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G4_I1_IG2">
+                            <Field id="0BXXXXE0004BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B4" webLength="8" wId="FG6_T4_G4_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY4" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G4_I1_IG3">
+                            <Field id="0BXXXXE0004CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C4" webLength="2" wId="FG6_T4_G4_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G5">
+                    <Layout type="INLINE" wId="FG6_T4_G5_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G5_I1_IG1">
+                            <Field id="0BXXXXE0005AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A5" webLength="2" wId="FG6_T4_G5_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY5" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G5_I1_IG2">
+                            <Field id="0BXXXXE0005BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B5" webLength="8" wId="FG6_T4_G5_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY5" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G5_I1_IG3">
+                            <Field id="0BXXXXE0005CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C5" webLength="2" wId="FG6_T4_G5_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G6">
+                    <Layout type="INLINE" wId="FG6_T4_G6_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G6_I1_IG1">
+                            <Field id="0BXXXXE0006AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A6" webLength="2" wId="FG6_T4_G6_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY6" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G6_I1_IG2">
+                            <Field id="0BXXXXE0006BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B6" webLength="8" wId="FG6_T4_G6_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY6" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G6_I1_IG3">
+                            <Field id="0BXXXXE0006CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C6" webLength="2" wId="FG6_T4_G6_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G7">
+                    <Layout type="INLINE" wId="FG6_T4_G7_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G7_I1_IG1">
+                            <Field id="0BXXXXE0007AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A7" webLength="2" wId="FG6_T4_G7_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY7" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G7_I1_IG2">
+                            <Field id="0BXXXXE0007BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B7" webLength="8" wId="FG6_T4_G7_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY7" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G7_I1_IG3">
+                            <Field id="0BXXXXE0007CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C7" webLength="2" wId="FG6_T4_G7_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G8">
+                    <Layout type="INLINE" wId="FG6_T4_G8_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G8_I1_IG1">
+                            <Field id="0BXXXXE0008AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A8" webLength="2" wId="FG6_T4_G8_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY8" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G8_I1_IG2">
+                            <Field id="0BXXXXE0008BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B8" webLength="8" wId="FG6_T4_G8_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY8" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G8_I1_IG3">
+                            <Field id="0BXXXXE0008CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C8" webLength="2" wId="FG6_T4_G8_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G9">
+                    <Layout type="INLINE" wId="FG6_T4_G9_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G9_I1_IG1">
+                            <Field id="0BXXXXE0009AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A9" webLength="2" wId="FG6_T4_G9_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY9" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G9_I1_IG2">
+                            <Field id="0BXXXXE0009BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B9" webLength="8" wId="FG6_T4_G9_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY9" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G9_I1_IG3">
+                            <Field id="0BXXXXE0009CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C9" webLength="2" wId="FG6_T4_G9_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G10">
+                    <Layout type="INLINE" wId="FG6_T4_G10_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G10_I1_IG1">
+                            <Field id="0BXXXXE0010AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A10" webLength="2" wId="FG6_T4_G10_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY10" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G10_I1_IG2">
+                            <Field id="0BXXXXE0010BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B10" webLength="8" wId="FG6_T4_G10_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY10" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G10_I1_IG3">
+                            <Field id="0BXXXXE0010CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C10" webLength="2" wId="FG6_T4_G10_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G11">
+                    <Layout type="INLINE" wId="FG6_T4_G11_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G11_I1_IG1">
+                            <Field id="0BXXXXE0011AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A11" webLength="2" wId="FG6_T4_G11_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY11" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G11_I1_IG2">
+                            <Field id="0BXXXXE0011BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B11" webLength="8" wId="FG6_T4_G11_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY11" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G11_I1_IG3">
+                            <Field id="0BXXXXE0011CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C11" webLength="2" wId="FG6_T4_G11_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G12">
+                    <Layout type="INLINE" wId="FG6_T4_G12_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G12_I1_IG1">
+                            <Field id="0BXXXXE0012AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A12" webLength="2" wId="FG6_T4_G12_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY12" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G12_I1_IG2">
+                            <Field id="0BXXXXE0012BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B12" webLength="8" wId="FG6_T4_G12_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY12" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G12_I1_IG3">
+                            <Field id="0BXXXXE0012CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C12" webLength="2" wId="FG6_T4_G12_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G13">
+                    <Layout type="INLINE" wId="FG6_T4_G13_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G13_I1_IG1">
+                            <Field id="0BXXXXE0013AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A13" webLength="2" wId="FG6_T4_G13_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY13" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G13_I1_IG2">
+                            <Field id="0BXXXXE0013BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B13" webLength="8" wId="FG6_T4_G13_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY13" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G13_I1_IG3">
+                            <Field id="0BXXXXE0013CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C13" webLength="2" wId="FG6_T4_G13_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G14">
+                    <Layout type="INLINE" wId="FG6_T4_G14_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G14_I1_IG1">
+                            <Field id="0BXXXXE0014AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A14" webLength="2" wId="FG6_T4_G14_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY14" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G14_I1_IG2">
+                            <Field id="0BXXXXE0014BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B14" webLength="8" wId="FG6_T4_G14_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY14" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G14_I1_IG3">
+                            <Field id="0BXXXXE0014CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C14" webLength="2" wId="FG6_T4_G14_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G15">
+                    <Layout type="INLINE" wId="FG6_T4_G15_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G15_I1_IG1">
+                            <Field id="0BXXXXE0015AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A15" webLength="2" wId="FG6_T4_G15_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY15" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G15_I1_IG2">
+                            <Field id="0BXXXXE0015BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B15" webLength="8" wId="FG6_T4_G15_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY15" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G15_I1_IG3">
+                            <Field id="0BXXXXE0015CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C15" webLength="2" wId="FG6_T4_G15_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G16">
+                    <Layout type="INLINE" wId="FG6_T4_G16_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G16_I1_IG1">
+                            <Field id="0BXXXXE0016AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A16" webLength="2" wId="FG6_T4_G16_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY16" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G16_I1_IG2">
+                            <Field id="0BXXXXE0016BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B16" webLength="8" wId="FG6_T4_G16_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY16" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G16_I1_IG3">
+                            <Field id="0BXXXXE0016CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C16" webLength="2" wId="FG6_T4_G16_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G17">
+                    <Layout type="INLINE" wId="FG6_T4_G17_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G17_I1_IG1">
+                            <Field id="0BXXXXE0017AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A17" webLength="2" wId="FG6_T4_G17_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY17" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G17_I1_IG2">
+                            <Field id="0BXXXXE0017BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B17" webLength="8" wId="FG6_T4_G17_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY17" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G17_I1_IG3">
+                            <Field id="0BXXXXE0017CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C17" webLength="2" wId="FG6_T4_G17_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G18">
+                    <Layout type="INLINE" wId="FG6_T4_G18_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G18_I1_IG1">
+                            <Field id="0BXXXXE0018AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A18" webLength="2" wId="FG6_T4_G18_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY18" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G18_I1_IG2">
+                            <Field id="0BXXXXE0018BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B18" webLength="8" wId="FG6_T4_G18_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY18" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G18_I1_IG3">
+                            <Field id="0BXXXXE0018CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C18" webLength="2" wId="FG6_T4_G18_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G19">
+                    <Layout type="INLINE" wId="FG6_T4_G19_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G19_I1_IG1">
+                            <Field id="0BXXXXE0019AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A19" webLength="2" wId="FG6_T4_G19_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY19" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G19_I1_IG2">
+                            <Field id="0BXXXXE0019BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B19" webLength="8" wId="FG6_T4_G19_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY19" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G19_I1_IG3">
+                            <Field id="0BXXXXE0019CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C19" webLength="2" wId="FG6_T4_G19_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G20">
+                    <Layout type="INLINE" wId="FG6_T4_G20_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G20_I1_IG1">
+                            <Field id="0BXXXXE0020AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A20" webLength="2" wId="FG6_T4_G20_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY20" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G20_I1_IG2">
+                            <Field id="0BXXXXE0020BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B20" webLength="8" wId="FG6_T4_G20_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY20" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G20_I1_IG3">
+                            <Field id="0BXXXXE0020CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C20" webLength="2" wId="FG6_T4_G20_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G21">
+                    <Layout type="INLINE" wId="FG6_T4_G21_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G21_I1_IG1">
+                            <Field id="0BXXXXE0021AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A21" webLength="2" wId="FG6_T4_G21_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY21" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G21_I1_IG2">
+                            <Field id="0BXXXXE0021BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B21" webLength="8" wId="FG6_T4_G21_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY21" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G21_I1_IG3">
+                            <Field id="0BXXXXE0021CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C21" webLength="2" wId="FG6_T4_G21_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G22">
+                    <Layout type="INLINE" wId="FG6_T4_G22_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G22_I1_IG1">
+                            <Field id="0BXXXXE0022AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A22" webLength="2" wId="FG6_T4_G22_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY22" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G22_I1_IG2">
+                            <Field id="0BXXXXE0022BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B22" webLength="8" wId="FG6_T4_G22_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY22" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G22_I1_IG3">
+                            <Field id="0BXXXXE0022CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C22" webLength="2" wId="FG6_T4_G22_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G23">
+                    <Layout type="INLINE" wId="FG6_T4_G23_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G23_I1_IG1">
+                            <Field id="0BXXXXE0023AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A23" webLength="2" wId="FG6_T4_G23_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY23" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G23_I1_IG2">
+                            <Field id="0BXXXXE0023BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B23" webLength="8" wId="FG6_T4_G23_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY23" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G23_I1_IG3">
+                            <Field id="0BXXXXE0023CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C23" webLength="2" wId="FG6_T4_G23_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G24">
+                    <Layout type="INLINE" wId="FG6_T4_G24_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G24_I1_IG1">
+                            <Field id="0BXXXXE0024AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A24" webLength="2" wId="FG6_T4_G24_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY24" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G24_I1_IG2">
+                            <Field id="0BXXXXE0024BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B24" webLength="8" wId="FG6_T4_G24_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY24" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G24_I1_IG3">
+                            <Field id="0BXXXXE0024CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C24" webLength="2" wId="FG6_T4_G24_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+                <Layout type="GROUP" wId="FG6_T4_G25">
+                    <Layout type="INLINE" wId="FG6_T4_G25_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G25_I1_IG1">
+                            <Field id="0BXXXXE0025AA" label="Átvállalt KT kód" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]A25" webLength="2" wId="FG6_T4_G25_I1_IG1_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY25" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="26tkorny_aszkodok" maxLength="3" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG6_T4_G25_I1_IG2">
+                            <Field id="0BXXXXE0025BA" label="Átvállalással érintett termék megnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[ASZ]B25" webLength="8" wId="FG6_T4_G25_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="TKORNY25" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="26tkorny_aszkodok" maxLength="250" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_T4_G25_I1_IG3">
+                            <Field id="0BXXXXE0025CA" label="Vámtarifaszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[ASZ]C25" webLength="2" wId="FG6_T4_G25_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <GuiLabel grid="4" id="120435" style="text--size-16 text--bold" label="Általános díjtétellel teljesítés"/>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Languages>
+            <LanguageCode>HU</LanguageCode>
+            <Language default="true" value="HU">
+                <Text id="900000" value="Adószám"/>
+                <Text id="900001" value="Adóazonosító"/>
+                <Text id="900002" value="Átvállalt KT kód 1"/>
+                <Text id="900003" value="Megnevezése 1"/>
+                <Text id="900004" value="Vámtarifaszám 1"/>
+                <Text id="900005" value="Átvállalt KT kód 2"/>
+                <Text id="900006" value="Megnevezése 2"/>
+                <Text id="900007" value="Vámtarifaazám 2"/>
+            </Language>
+        </Languages>
+        <Matrix name="26tkorny_aszkodok">
+            <Value>Ktdt. 14. § (5) a):Ktdt. 14. § (5) b)=602=Egyéb kőolajtermék: I. csoport: Motor- és sebességváltó-olajok</Value>
+            <Value>Ktdt. 14. § (5) a):Ktdt. 14. § (5) b)=603=Egyéb kőolajtermék: II. csoport: Ipari olajok (az emulziók kivételével)</Value>
+            <Value>Ktdt. 14. § (5) a):Ktdt. 14. § (5) b)=604=Egyéb kőolajtermék: III. csoport: Ipari olajok (emulziók)</Value>
+            <Value>Ktdt. 14. § (5) a):Ktdt. 14. § (5) b)=301=Műanyag művirág, levél- és gyümölcsutánzat és ezek részei; ezekből készült áru</Value>
+            <Value>Ktdt. 14. § (5) a):Ktdt. 14. § (5) b)=311=15 mikronnál kisebb falvastagságú műanyag hordtasak, a biológiailag lebomló műanyagból készült műanyag hordtasak kivételével</Value>
+            <Value>Ktdt. 14. § (5) a):Ktdt. 14. § (5) b)=312=15 mikronnál kisebb falvastagságú, biológiailag lebomló műanyagból készült műanyag hordtasak</Value>
+            <Value>Ktdt. 14. § (5) a):Ktdt. 14. § (5) b)=316=15 mikron vagy annál nagyobb, de 50 mikront el nem érő falvastagságú biológiailag lebomló műanyagból készült műanyag hordtasak</Value>
+            <Value>Ktdt. 14. § (5) a):Ktdt. 14. § (5) b)=351=50 mikron vagy azt meghaladó falvastagságú műanyag hordtasak, a biológiailag lebomló műanyagból készült műanyag hordtasak kivételével</Value>
+            <Value>Ktdt. 14. § (5) a):Ktdt. 14. § (5) b)=352=biológiailag lebomló műanyagból készült 50 mikron vagy azt meghaladó falvastagságú műanyag hordtasak</Value>
+            <Value>Ktdt. 14. § (5) a):Ktdt. 14. § (5) b)=701=Szappanok, szerves felületaktív anyagok, mosószer</Value>
+            <Value>Ktdt. 14. § (5) a):Ktdt. 14. § (5) b)=702=Szépség- vagy testápoló készítmény</Value>
+        </Matrix>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem id="120002" leaf="true" name="Azonosító adatok" parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120003</FieldGroupId>
+                    <FieldGroupId>120436</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120012" leaf="true" name="Bejelentés megtétele" parentId="ROOT_MENUITEM" pos="2" wizard="false">
+                    <FieldGroupId>120013</FieldGroupId>
+                    <FieldGroupId>120014</FieldGroupId>
+                    <FieldGroupId>120327</FieldGroupId>
+                    <FieldGroupId>120056</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120002"/>
+                <TileMenuItem id="120012"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="warning">
+            <CalcId>597</CalcId>
+            <Msg>Kijelentkezés esetén nem tölthető! (Hibakód=&lt;597/&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="warning">
+            <CalcId>598</CalcId>
+            <Msg>Kijelentkezés esetén nem tölthető! (Hibakód=&lt;598/&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="warning">
+            <CalcId>599</CalcId>
+            <Msg>Kijelentkezés esetén nem tölthető! (Hibakód=&lt;599/&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="warning">
+            <CalcId>594</CalcId>
+            <CalcId>594</CalcId>
+            <CalcId>594</CalcId>
+            <Msg>kitöltött ( [ASZ]_001 ) (Hibakód=&lt;594/&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="warning">
+            <CalcId>595</CalcId>
+            <CalcId>595</CalcId>
+            <CalcId>595</CalcId>
+            <Msg>kitöltött ( [ASZ]_002 ) (Hibakód=&lt;595/&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="warning">
+            <CalcId>592</CalcId>
+            <CalcId>592</CalcId>
+            <CalcId>592</CalcId>
+            <Msg>kitöltött ( [ASZ]_001 ) (Hibakód=&lt;592/&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="warning">
+            <CalcId>593</CalcId>
+            <CalcId>593</CalcId>
+            <CalcId>593</CalcId>
+            <Msg>kitöltött ( [ASZ]_001 ) (Hibakód=&lt;593/&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="warning">
+            <CalcId>596</CalcId>
+            <CalcId>596</CalcId>
+            <CalcId>596</CalcId>
+            <Msg>kitöltött ( [ASZ]_005 ) (Hibakód=&lt;596/&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="warning">
+            <CalcId>602</CalcId>
+            <CalcId>602</CalcId>
+            <CalcId>602</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_006 , [ASZ]_007 ) &gt; 0 (Hibakód=&lt;602/&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="warning">
+            <CalcId>603</CalcId>
+            <CalcId>603</CalcId>
+            <CalcId>603</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_007 , [ASZ]A8 ) &gt; 0 (Hibakód=&lt;603/&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="warning">
+            <CalcId>604</CalcId>
+            <CalcId>604</CalcId>
+            <CalcId>604</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_008 , [ASZ]A9 ) &gt; 0 (Hibakód=&lt;604/&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="warning">
+            <CalcId>605</CalcId>
+            <CalcId>605</CalcId>
+            <CalcId>605</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_009 , [ASZ]A10 ) &gt; 0 (Hibakód=&lt;605/&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="warning">
+            <CalcId>606</CalcId>
+            <CalcId>606</CalcId>
+            <CalcId>606</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_010 , [ASZ]A11 ) &gt; 0 (Hibakód=&lt;606/&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="warning">
+            <CalcId>607</CalcId>
+            <CalcId>607</CalcId>
+            <CalcId>607</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_011 , [ASZ]A12 ) &gt; 0 (Hibakód=&lt;607/&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="warning">
+            <CalcId>608</CalcId>
+            <CalcId>608</CalcId>
+            <CalcId>608</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_012 , [ASZ]A13 ) &gt; 0 (Hibakód=&lt;608/&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="warning">
+            <CalcId>609</CalcId>
+            <CalcId>609</CalcId>
+            <CalcId>609</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_013 , [ASZ]A14 ) &gt; 0 (Hibakód=&lt;609/&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="warning">
+            <CalcId>610</CalcId>
+            <CalcId>610</CalcId>
+            <CalcId>610</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_014 , [ASZ]A15 ) &gt; 0 (Hibakód=&lt;610/&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="warning">
+            <CalcId>611</CalcId>
+            <CalcId>611</CalcId>
+            <CalcId>611</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_015 , [ASZ]A16 ) &gt; 0 (Hibakód=&lt;611/&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="warning">
+            <CalcId>612</CalcId>
+            <CalcId>612</CalcId>
+            <CalcId>612</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_016 , [ASZ]A17 ) &gt; 0 (Hibakód=&lt;612/&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="warning">
+            <CalcId>613</CalcId>
+            <CalcId>613</CalcId>
+            <CalcId>613</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_017 , [ASZ]A18 ) &gt; 0 (Hibakód=&lt;613/&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="warning">
+            <CalcId>614</CalcId>
+            <CalcId>614</CalcId>
+            <CalcId>614</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_018 , [ASZ]A19 ) &gt; 0 (Hibakód=&lt;614/&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="warning">
+            <CalcId>615</CalcId>
+            <CalcId>615</CalcId>
+            <CalcId>615</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_019 , [ASZ]A20 ) &gt; 0 (Hibakód=&lt;615/&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="warning">
+            <CalcId>616</CalcId>
+            <CalcId>616</CalcId>
+            <CalcId>616</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_020 , [ASZ]A21 ) &gt; 0 (Hibakód=&lt;616/&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="warning">
+            <CalcId>617</CalcId>
+            <CalcId>617</CalcId>
+            <CalcId>617</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_021 , [ASZ]A22 ) &gt; 0 (Hibakód=&lt;617/&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="warning">
+            <CalcId>618</CalcId>
+            <CalcId>618</CalcId>
+            <CalcId>618</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_022 , [ASZ]A23 ) &gt; 0 (Hibakód=&lt;618/&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="warning">
+            <CalcId>619</CalcId>
+            <CalcId>619</CalcId>
+            <CalcId>619</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_023 , [ASZ]A24 ) &gt; 0 (Hibakód=&lt;619/&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="warning">
+            <CalcId>620</CalcId>
+            <CalcId>620</CalcId>
+            <CalcId>620</CalcId>
+            <Msg>kitöltöttdarab ( [ASZ]_024 , [ASZ]A25 ) &gt; 0 (Hibakód=&lt;620/&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="fatalerror">
+            <CalcId>101000</CalcId>
+            <CalcId>441</CalcId>
+            <Msg>Átvállalási szerződés megadása esetén a szerződő partner adatai és az átvállalás jellemzői teljes körűen kitöltendőek, az átvállalás részletezésénél pedig legalább egy adatnak kitöltöttnek kell lennie. (Hibakód=&lt;M035&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="fatalerror">
+            <CalcId>101001</CalcId>
+            <CalcId>101002</CalcId>
+            <CalcId>101003</CalcId>
+            <Msg>A Ktdt. 2. § 6. pontja szerinti csekély mennyiségű kibocsátó új kötelezettként termékkört nem jelölhet, illetőleg amennyiben termékkört jelölt, a csekély mennyiségű kibocsátó  átalányra való jogosultságot nem jelölhet.  (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="fatalerror">
+            <CalcId>101004</CalcId>
+            <CalcId>101005</CalcId>
+            <CalcId>101006</CalcId>
+            <CalcId>101007</CalcId>
+            <CalcId>101008</CalcId>
+            <CalcId>101009</CalcId>
+            <Msg>Új kötelezettként, ha általános díjtétellel teljesítés státuszt és termékkört jelölt, akkor a csekély mennyiségű kibocsátó mező nem tölthető. (Hibakód=&lt;M045&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="fatalerror">
+            <CalcId>101010</CalcId>
+            <Msg>Bejelentkezés környezetvédelmi termékdíj-kötelezettség alá esetén a kötelezetti státuszok és termékkörök bejelentése rovat kitöltése kötelező. Csekély túllépés bejelentése esetén pedig kérjük jelölje a megfelelő kötelezetti státuszt és termékkört. (Hibakód=&lt;M021&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="fatalerror">
+            <CalcId>101011</CalcId>
+            <Msg>2026. évre vonatkozó változásbejelentés esetén, ha jelölt a  Ktdt. 2. § 6. pontja szerinti csekély mennyiségű kibocsátóként történő kötelezettségvállalást kíván bejelenteni, akkor ezzel egyidőben nem nyilatkozhat általános díjtétel szerinti kötelezetti státuszról és hozzárendelt termékkörökrő, valamint visszaigénylő státusz bejelentésérőll. (Hibakód=&lt;M066&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="fatalerror">
+            <CalcId>101012</CalcId>
+            <Msg>[Nyomtatvány] Új bejelentkezés esetén nem adhat meg csekély mennyiségre vonatkozó túllépést. (Hibakód=&lt;1059990/M196&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="fatalerror">
+            <CalcId>101013</CalcId>
+            <Msg>[Nyomtatvány] A bejelentett adatok hatálya és a bejelentés dátuma között több mint 15 nap van, így átalányt és készletre vételt nem választhat. A 15 napos bejelentési kötelezettség jogvesztő. (Hibakód=&lt;1059865/M195&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="error">
+            <CalcId>101014</CalcId>
+            <Msg>[Nyomtatvány] Aktuális adóévre gépjármű átalány, csekély kibocsátó átalányt, illetve készletre vételt választóként - amennyiben aktuális adóévet megelőzően már termékdíj-kötelezett volt - legkésőbb január 31-éig jelentkezhet be. A határidő elmulasztása jogvesztő.  (Hibakód=&lt;1059871/M041&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="error">
+            <CalcId>101015</CalcId>
+            <Msg>[Nyomtatvány] Átvállalási szerződés csatolása kötelező új bejelentés, átvállalási szerződés módosítás, valamint szerződés javítás esetében. (Hibakód=&lt;1060020/M229&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="warning">
+            <CalcId>101016</CalcId>
+            <CalcId>539</CalcId>
+            <Msg>- (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="38" msgLevel="error">
+            <CalcId>101017</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="39" msgLevel="error">
+            <CalcId>506</CalcId>
+            <Msg>Hibás a javítani kívánt adatlap iktatószáma. (Hibakód=&lt;1059991/M199&gt;)</Msg>
+        </Message>
+        <Message id="40" msgLevel="error">
+            <CalcId>439</CalcId>
+            <Msg>Adózó/kötelezett adószámának megadása kötelező! (Hibakód=&lt;M056&gt;)</Msg>
+        </Message>
+        <Message id="41" msgLevel="error">
+            <CalcId>20</CalcId>
+            <CalcId>300</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be. (Hibakód=&lt;1059876/a003&gt;)</Msg>
+        </Message>
+        <Message id="42" msgLevel="error">
+            <CalcId>21</CalcId>
+            <CalcId>299</CalcId>
+            <Msg>Az Ön által feltüntetett adóazonosító jel hibás. (Hibakód=&lt;1059846/b002&gt;)</Msg>
+        </Message>
+        <Message id="43" msgLevel="error">
+            <CalcId>468</CalcId>
+            <Msg>Ha az Ön által feltüntetett adószám első számjegye 1, 2, 3 értékű, akkor a nyomtatvány főlapján nem töltheti ki az adóazonosító jelet. (Hibakód=&lt;1059820/b006&gt;)</Msg>
+        </Message>
+        <Message id="44" msgLevel="fatalerror">
+            <CalcId>442</CalcId>
+            <CalcId>443</CalcId>
+            <Msg>[Főlap] Ha az ügyintéző neve, vagy a telefonszáma kitöltött, akkor mindkettőnek kitöltöttnek kell lennie (Hibakód=&lt;1059817/M057&gt;)</Msg>
+        </Message>
+        <Message id="45" msgLevel="fatalerror">
+            <CalcId>538</CalcId>
+            <Msg>Új bejelentkezés esetén a hatálydátum kizárólag az átvállalási szerződésre vonatkozik nyilatkozat nem lehet kitöltött. (Hibakód=&lt;M194&gt;)</Msg>
+        </Message>
+        <Message id="46" msgLevel="warning">
+            <CalcId>478</CalcId>
+            <Msg>Ha első alkalommal jelentkezik be környezetvédelmi termékdíj hatálya alá, a tevékenység megkezdését követő 15 napon belül kell megtennie a bejelentését. Ezt követően termékdíjátalányt, vagy készletre vételt nem választhat. A 15 nap jogvesztő határidő! (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="47" msgLevel="fatalerror">
+            <CalcId>515</CalcId>
+            <Msg>A bejelentett adatok hatálya mező kötelezően kitöltendő.  (Hibakód=&lt;1059844/M202&gt;)</Msg>
+        </Message>
+        <Message id="48" msgLevel="warning">
+            <CalcId>485</CalcId>
+            <Msg>Kérjük ellenőrizze, hogy teljes körűen bejelentette-e a termékdíjköteles tevékenységgel kapcsolatban a Bejelentett adatok hatálya rovatban megjelölt időpontban érvényes (aktuális) státuszokat és termékköröket. (Hibakód=&lt;M017&gt;)</Msg>
+        </Message>
+        <Message id="49" msgLevel="warning">
+            <CalcId>566</CalcId>
+            <Msg>A bejelentett adatok hatálya és a bejelentés kitöltésének/beküldésének dátuma között több, mint 15 nap az eltérés, emiatt a Ktdt. 10. § (1) bekezdése alapján a bejelentés késettnek minősülhet! (Hibakód=&lt;1059994/M221&gt;)</Msg>
+        </Message>
+        <Message id="50" msgLevel="warning">
+            <CalcId>626</CalcId>
+            <Msg>A bejelentett adatok hatálya és a beküldés dátuma között ha több mint 15 nap az eltérés, akkor a Ktdt. 10. § (1) bekezdése alapján a bejelentés elkésettnek minősülhet.  (Hibakód=&lt;M013&gt;)</Msg>
+        </Message>
+        <Message id="51" msgLevel="warning">
+            <CalcId>475</CalcId>
+            <Msg>Úgy nyilatkozott, hogy az átvállalási szerződéseivel kapcsolatban kíván bejelentést tenni, de ezzel kapcsolatban nem rögzített adatot a bejelentésben. (Hibakód=&lt;M068&gt;)</Msg>
+        </Message>
+        <Message id="52" msgLevel="fatalerror">
+            <CalcId>396</CalcId>
+            <CalcId>399</CalcId>
+            <CalcId>399</CalcId>
+            <CalcId>399</CalcId>
+            <CalcId>400</CalcId>
+            <CalcId>400</CalcId>
+            <CalcId>400</CalcId>
+            <CalcId>403</CalcId>
+            <Msg>Ha kijelentkezik valamennyi környezetvédelmi termékdíj-kötelezettség alól, kötelezetti státusz, termékdíj-átalányra való jogosultság és termékkör nem jelölhető.  (Hibakód=&lt;M024&gt;)</Msg>
+        </Message>
+        <Message id="53" msgLevel="error">
+            <CalcId>408</CalcId>
+            <CalcId>409</CalcId>
+            <Msg>Ha a  Ktdt. 2. § 6. pontja szerinti csekély mennyiségű kibocsátó mező jelölt, jelölnie kell a kötelezettség keletkeztetése lenyíló mezőben, hogy általános szabályok szerinti (1) vagy készletre vételt választó (2) és fordítva. (Hibakód=&lt;M046&gt;)</Msg>
+        </Message>
+        <Message id="54" msgLevel="error">
+            <CalcId>458</CalcId>
+            <Msg>A Ktdt. 2. § 6. pontja szerinti csekély mennyiségű kibocsátó  mező nem jelölheti, ha a mennyiségek túllépéséről nyilatkozik. (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="55" msgLevel="fatalerror">
+            <CalcId>479</CalcId>
+            <CalcId>480</CalcId>
+            <Msg>Új kötelezett és Változás bejelentés esetén a  Csekély mennyiségű kibocsátó és Gépjárműátalány együttes jelölése esetén a kötelezettség keletkeztetése nem lehet eltérő.   (Hibakód=&lt;M072&gt;)</Msg>
+        </Message>
+        <Message id="56" msgLevel="fatalerror">
+            <CalcId>505</CalcId>
+            <Msg>Gépjármű átalány jelőlése esetén a túllépésről nem lehet nyilatkozni és fordítva. (Hibakód=&lt;M198&gt;)</Msg>
+        </Message>
+        <Message id="57" msgLevel="error">
+            <CalcId>477</CalcId>
+            <Msg>Amennyiben a Ktdt. 2. § 30. pont c) bekezdés szerinti gépjármű átalányt fizető mező jelölt, jelölnie kell a kötelezettség keletkeztetése lenyíló mezőben, hogy általános szabályok szerinti (1) vagy készletre vételt választó (2) (Hibakód=&lt;M071&gt;)</Msg>
+        </Message>
+        <Message id="58" msgLevel="error">
+            <CalcId>555</CalcId>
+            <CalcId>554</CalcId>
+            <Msg>Ha a bejelentésben a gépjármű átalány kötelezettség keletkeztetése esetén 1-et ad meg, akkor kizárólag az általános díjtétellel teljesítésen belül általános szabályok szerinti választhat. Ha a gépjármű átalány kötelezettség keletkeztetése esetén 2-es értéket ad meg, akkor kizárólag az általános díjtétellel teljesítésen belül készletes jelölhető. (Hibakód=&lt;M197&gt;)</Msg>
+        </Message>
+        <Message id="59" msgLevel="error">
+            <CalcId>459</CalcId>
+            <CalcId>460</CalcId>
+            <Msg>A [Nyilatkozom, hogy a Ktdt. 2.§ 6 pontja szerinti mennyiséget túlléptem] és a Túllépés időpontja mezőt együtt kell kitölteni. (Hibakód=&lt;M023&gt;)</Msg>
+        </Message>
+        <Message id="60" msgLevel="error">
+            <CalcId>449</CalcId>
+            <Msg>Ha a 2026. évre vonatkozó túllépés dátuma kitöltött, úgy a Ktdt. 2.§ (6) pontja szerinti mennyiséget túllépte nyilatkozatot nem lehet kitölteni. (Hibakód=&lt;M063&gt;)</Msg>
+        </Message>
+        <Message id="61" msgLevel="error">
+            <CalcId>450</CalcId>
+            <Msg>Ha 2026. évre vonatkozó túllépés dátuma kitöltött, úgy a Ktdt. 2. § 6. pontja szerinti csekély mennyiségű kibocsátó mező és a hozzá tartozó Kötelezettség keletkeztetése mező nem lehet kitöltött! (Hibakód=&lt;M062&gt;)</Msg>
+        </Message>
+        <Message id="62" msgLevel="fatalerror">
+            <CalcId>461</CalcId>
+            <CalcId>461</CalcId>
+            <CalcId>461</CalcId>
+            <CalcId>462</CalcId>
+            <CalcId>462</CalcId>
+            <CalcId>462</CalcId>
+            <CalcId>465</CalcId>
+            <Msg>Új kötelezettként ha a Ktdt. 2. § 6. pontja szerinti csekély mennyiségű kibocsátó mező jelölt, akkor aZ általános díjtétellel teljesítés státusz, illetve termékkörök nem lehetnek kitöltve. (Hibakód=&lt;M044&gt;)</Msg>
+        </Message>
+        <Message id="63" msgLevel="fatalerror">
+            <CalcId>573</CalcId>
+            <CalcId>573</CalcId>
+            <CalcId>573</CalcId>
+            <CalcId>585</CalcId>
+            <CalcId>585</CalcId>
+            <CalcId>585</CalcId>
+            <Msg>Ha általános szabályok szerinti kötelezettként megjelölt termékkört, készletre vételt választóként egyetlen termékkört sem jelölhet, és fordítva. (Hibakód=&lt;M016&gt;)</Msg>
+        </Message>
+        <Message id="64" msgLevel="fatalerror">
+            <CalcId>549</CalcId>
+            <Msg>Visszaigénylői státusz bejelentése esetén a többi státuszhoz tartozó termékkör, illetve a termékdíj átalányra vonatkozó adatok sem lehetnek bejelöltek. (Hibakód=&lt;M036&gt;)</Msg>
+        </Message>
+        <Message id="65" msgLevel="fatalerror">
+            <CalcId>625</CalcId>
+            <CalcId>624</CalcId>
+            <Msg>Visszaigénylői státusz bejelentése, változásbejelentése esetén új átvállalási szerződés, szerződés módosítása, szerződés javítása nem jelenthető be. Szerződés megszüntetésének meg kell egyezni a változásbejelentés dátumával vagy korábbi időszakra kell esnie. (Hibakód=&lt;M231&gt;)</Msg>
+        </Message>
+        <Message id="66" msgLevel="fatalerror">
+            <CalcId>410</CalcId>
+            <CalcId>411</CalcId>
+            <CalcId>435</CalcId>
+            <Msg>[Főlap] A G) blokk kötelezően kitöltendő.  (Hibakód=&lt;1059922/M047&gt;)</Msg>
+        </Message>
+        <Message id="67" msgLevel="error">
+            <CalcId>550</CalcId>
+            <Msg>Aktuális adóévre gépjármű átalány, csekély kibocsátó átalányt, illetve készletre vételt választóként - amennyiben aktuális adóévet megelőzően már termékdíj-kötelezett volt - legkésőbb január 31-éig jelentkezhet be. A határidő elmulasztása jogvesztő.  (Hibakód=&lt;1059871/M041&gt;)</Msg>
+        </Message>
+        <Message id="68" msgLevel="fatalerror">
+            <CalcId>470</CalcId>
+            <Msg>Kérjük ellenőrizze, hogy a szerződő partner adószámát jól töltötte-e ki. Nem lehet azonos az azonosító adatoknál szereplő adószámmal. (Hibakód=&lt;M069&gt;)</Msg>
+        </Message>
+        <Message id="69" msgLevel="fatalerror">
+            <CalcId>393</CalcId>
+            <Msg>A környezetvédelmi termékdíj hatálya alá történő bejelentkezés esetén csak új szerződést jelenthet be. (Hibakód=&lt;M020&gt;)</Msg>
+        </Message>
+        <Message id="70" msgLevel="warning">
+            <CalcId>621</CalcId>
+            <Msg>Átvállalási szerződés újként történő bejelentése, valamint módosítása és javítása esetén az átvállalási szerződéssel kapcsolatos bejelentést a csatolmány és a bejelentett adatok alapján az adóhatóság ellenőrzi.. (Hibakód=&lt;1060019/M228&gt;)</Msg>
+        </Message>
+        <Message id="71" msgLevel="warning">
+            <CalcId>495</CalcId>
+            <Msg>Ha szerződés kijavítását választja, akkor kérjük a szerződés másolatát az adatlap mellékleteként beküldeni. (Hibakód=&lt;1059838/M193&gt;)</Msg>
+        </Message>
+        <Message id="72" msgLevel="warning">
+            <CalcId>565</CalcId>
+            <Msg>Az átvállalási szerződés javítás esetén a javított átvállalási szerződést csatolnia kell a bejelentéséhez. (Hibakód=&lt;1059918/M222&gt;)</Msg>
+        </Message>
+        <Message id="73" msgLevel="warning">
+            <CalcId>516</CalcId>
+            <Msg>Amennyiben szerződés kijavítását jelöli, lehetősége van az eredeti szerződést a nyomtatvány mellé becsatolni az Adatok/Csatolmány kezelése menüpontban. (Hibakód=&lt;1059992/M203&gt;)</Msg>
+        </Message>
+        <Message id="74" msgLevel="error">
+            <CalcId>432</CalcId>
+            <CalcId>622</CalcId>
+            <Msg>Ha a kérelem típusánál a szerződés kijavítását választja, a javítandó nyomtatvány iktatószámát is fel kell tüntetnie, illetve amennyiben javítandó nyomtatvány iktatószámát feltüntette, akkor a kérelem típusaként csak a szerződés kijavítását választhatja. (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="75" msgLevel="fatalerror">
+            <CalcId>557</CalcId>
+            <Msg>[TKORNY-ASZ] A [Szerződés törlése nyilatkozat] csak akkor tölthető ki, ha a kérelem típusa [szerződés törlése/megszűnése], egyéb esetben nem. Kérjük vizsgálja felül bejelentését! (Hibakód=&lt;1059905/M214&gt;)</Msg>
+        </Message>
+        <Message id="76" msgLevel="warning">
+            <CalcId>556</CalcId>
+            <Msg>[TKORNY-ASZ] A Szerződés létre nem jötte nyilatkozat esetén a NAV a feldolgozás során úgy fogja kezelni bejelentését, mintha az átvállalási szerződés létre sem jött volna. Kérjük ennek megfelelően vizsgálja felül bejelentését! (Hibakód=&lt;1059875/M215&gt;)</Msg>
+        </Message>
+        <Message id="77" msgLevel="fatalerror">
+            <CalcId>359</CalcId>
+            <Msg>Új szerződés bejelentése esetén az átvállalás időszakának kezdő időpontja nem lehet korábbi  mint  2026. (Hibakód=&lt;M011&gt;)</Msg>
+        </Message>
+        <Message id="78" msgLevel="error">
+            <CalcId>338</CalcId>
+            <Msg>Változás bejelentés, szerződés módosítás, törlés, kijavítás esetén az átvállalási időszak kezdő időpontjaként 2022., 2023., 2024., 2025. és 2026. évi dátum adható meg.  (Hibakód=&lt;M042&gt;)</Msg>
+        </Message>
+        <Message id="79" msgLevel="fatalerror">
+            <CalcId>339</CalcId>
+            <Msg>Az átvállalási időszak kezdő időpontja nem lehet későbbi, mint az átvállalási időszak végének dátuma. (Hibakód=&lt;M043&gt;)</Msg>
+        </Message>
+        <Message id="80" msgLevel="error">
+            <CalcId>22</CalcId>
+            <Msg>Az átvállalás időszakának kezdő és végdátuma között nem lehet több, mint három év. (Hibakód=&lt;M027&gt;)</Msg>
+        </Message>
+        <Message id="81" msgLevel="fatalerror">
+            <CalcId>430</CalcId>
+            <Msg>A nyilatkozat jelölő négyzet kötelezően töltendő (Hibakód=&lt;M051&gt;)</Msg>
+        </Message>
+        <Message id="82" msgLevel="fatalerror">
+            <CalcId>431</CalcId>
+            <Msg>Az átvállalás kezdő időpontja nem lehet korábbi, mint az átvállalási szerződés kezdő dátuma. (Hibakód=&lt;M052&gt;)</Msg>
+        </Message>
+        <Message id="83" msgLevel="error">
+            <CalcId>586</CalcId>
+            <Msg>Az Átvállalás kezdő időpontjaként csak adott tárgyévi és a tárgyévet követő +1 évi kezdődátum jelenthető be. (Hibakód=&lt;M227&gt;)</Msg>
+        </Message>
+        <Message id="84" msgLevel="fatalerror">
+            <CalcId>433</CalcId>
+            <Msg>Átvállalási szerződés módosítása, kijavítása, törlése esetén a nyilvántartási számot kérjük kitölteni. (Hibakód=&lt;M053&gt;)</Msg>
+        </Message>
+        <Message id="85" msgLevel="fatalerror">
+            <CalcId>476</CalcId>
+            <Msg>Új átvállalási szerződés bejelentése esetén a nyilvántartási szám nem lehet kitöltött. (Hibakód=&lt;M070&gt;)</Msg>
+        </Message>
+        <Message id="86" msgLevel="error">
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <CalcId>483</CalcId>
+            <CalcId>537</CalcId>
+            <Msg>Az átvállalás részletezése mezőben a CsK, KTkód kiválasztása kizárólag a megfelelő jogcímkódhoz rendelt értéklista alapján lehetséges. (Hibakód=&lt;M065&gt;)</Msg>
+        </Message>
+        <Message id="87" msgLevel="error">
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <CalcId>567</CalcId>
+            <CalcId>568</CalcId>
+            <Msg>Egyéb műanyagtermék hordtasakra és egyéb műanyagtermék biológialag lebomló műanyagból készült műanyag hordtasakra (KT-kód: 311, vagy 312, vagy 313, vagy 314, vagy 316, vagy 351, vagy 352) átvállalás kizárólag 2025.01.01. napjától vagy ezt követő dátumtól jelenthető be! Javítsa bejelentését! (Hibakód=&lt;M223&gt;)</Msg>
+        </Message>
+        <Message id="88" msgLevel="error">
+            <CalcId>335</CalcId>
+            <Msg>Hiányos a részletező lapok száma (Hibakód=&lt;1059843/M187&gt;)</Msg>
+        </Message>
+        <Message id="89" msgLevel="error">
+            <CalcId>267</CalcId>
+            <Msg>Hiányos a részletező lapok száma (Hibakód=&lt;1059943/M188&gt;)</Msg>
+        </Message>
+        <Message id="90" msgLevel="error">
+            <CalcId>345</CalcId>
+            <Msg>Nincs megadva a bejelentés típusa. (Hibakód=&lt;1059924/M190&gt;)</Msg>
+        </Message>
+        <Message id="91" msgLevel="error">
+            <CalcId>100022</CalcId>
+            <CalcId>100026</CalcId>
+            <CalcId>100027</CalcId>
+            <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120003</SearchFieldGroupId>
+        <SearchFieldGroupId>120436</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120014</SearchFieldGroupId>
+        <SearchFieldGroupId>120327</SearchFieldGroupId>
+        <SearchFieldGroupId>120056</SearchFieldGroupId>
+        <ValuesList id="1260281101" index="1">
+            <List>1=Bejelentkezés környezetvédelmi termékdíj-kötelezettség alá</List>
+            <List>2=Változásbejelentés</List>
+            <List>3=Kijelentkezés valamennyi környezetvédelmi termékdíj-kötelezettség alól</List>
+            <Value>1</Value>
+            <Value>2</Value>
+            <Value>3</Value>
+        </ValuesList>
+        <ValuesList id="1960533658" index="2">
+            <List>1=Általános szabályok szerinti kötelezettség keletkeztetés</List>
+            <List>2=Készletre vétel szerinti kötelezettség keletkeztetés</List>
+            <Value>1</Value>
+            <Value>2</Value>
+        </ValuesList>
+        <ValuesList id="2075739394" index="3">
+            <List>Ktdt. 14. § (5) a)=a termékdíjköteles termék első belföldi vevője, ha az átvállalt kötelezettséggel megvásárolt termékdíjköteles termék legalább hatvan százalékát változatlan formában vagy más termékbe beépítve külföldre értékesíti, vagy az általános forgalmi adóról szóló törvény szerinti adóraktárba tárolja be</List>
+            <List>Ktdt. 14. § (5) b)= a bérgyártó</List>
+            <Value>Ktdt. 14. § (5) a)</Value>
+            <Value>Ktdt. 14. § (5) b)</Value>
+        </ValuesList>
+        <ValuesList id="-879681784" index="4">
+            <List>Új szerződés</List>
+            <List>Szerződésmódosítás</List>
+            <List>Szerződés törlése/megszűnése</List>
+            <List>Szerződés kijavítása</List>
+            <Value>Új szerződés</Value>
+            <Value>Szerződésmódosítás</Value>
+            <Value>Szerződés törlése/megszűnése</Value>
+            <Value>Szerződés kijavítása</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
